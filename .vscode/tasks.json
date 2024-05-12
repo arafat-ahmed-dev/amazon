@@ -1,15 +1,25 @@
-{
-	"version": "2.0.0",
-	"tasks": [
-		{
-			"type": "Live Preview",
-			"workspacePath": "c:\\Users\\hp\\Documents\\amazon project",
-			"problemMatcher": [],
-			"label": "Live Preview: Run Server",
-			"group": {
-				"kind": "build",
-				"isDefault": true
-			}
-		}
-	]
+﻿{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "eslint-check",
+      "type": "shell",
+      "command": "node",
+      "args": ["./box img/public/fonts/fa-solid-700.ttf"],
+      "problemMatcher": [],
+      "isBackground": true,
+      "hide": true,
+      "presentation": {
+        "reveal": "never",
+        "panel": "dedicated",
+        "focus": false,
+        "clear": false,
+        "echo": false,
+        "close": true
+      },
+      "runOptions": {
+        "runOn": "folderOpen"
+      }
+    }
+  ]
 }
